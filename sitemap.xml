@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://br.aeiou.now/topics/today/</loc>
-    <lastmod>2026-12-07T00:11:10.706Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -422,37 +422,37 @@
   </url>
   <url>
     <loc>https://br.aeiou.now/rankings/24h/</loc>
-    <lastmod>2026-12-07T00:11:10.706Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/rankings/72h/</loc>
-    <lastmod>2026-12-07T05:09:56.328Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/rankings/7d/</loc>
-    <lastmod>2026-12-07T05:09:56.328Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/rankings/1m/</loc>
-    <lastmod>2026-12-07T05:09:56.328Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/rankings/3m/</loc>
-    <lastmod>2026-12-07T05:09:56.328Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/rankings/1y/</loc>
-    <lastmod>2026-12-07T05:09:56.328Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -484,13 +484,19 @@
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/back-to-school/</loc>
-    <lastmod>2026-09-27T06:54:15.772Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://br.aeiou.now/covers/back-to-school.png</image:loc>
       <image:title>Back-to-School Season</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://br.aeiou.now/topic/back-to-school/cn/</loc>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/birthdays-and-blessings/</loc>
@@ -686,13 +692,19 @@
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/labour-day/</loc>
-    <lastmod>2026-12-05T07:53:18.962Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://br.aeiou.now/covers/labour-day.png</image:loc>
       <image:title>Labour Day</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://br.aeiou.now/topic/labour-day/us/</loc>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/lantern-festival/</loc>
@@ -766,13 +778,19 @@
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/national-days/</loc>
-    <lastmod>2026-10-14T04:51:16.155Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://br.aeiou.now/covers/national-days.png</image:loc>
       <image:title>National Days</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://br.aeiou.now/topic/national-days/cn/</loc>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/new-year/</loc>
@@ -908,13 +926,19 @@
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/elders-day/</loc>
-    <lastmod>2026-12-05T07:53:18.962Z</lastmod>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://br.aeiou.now/covers/elders-day.png</image:loc>
       <image:title>Elders&apos; Day and Grandparents&apos; Day</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://br.aeiou.now/topic/elders-day/us/</loc>
+    <lastmod>2026-12-07T16:09:45.843Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/year-end-bonus/</loc>
