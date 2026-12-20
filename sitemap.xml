@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://br.aeiou.now/topics/today/</loc>
-    <lastmod>2026-12-20T00:09:56.152Z</lastmod>
+    <lastmod>2026-12-20T12:10:15.648Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -422,19 +422,19 @@
   </url>
   <url>
     <loc>https://br.aeiou.now/rankings/24h/</loc>
-    <lastmod>2026-12-20T00:09:56.152Z</lastmod>
+    <lastmod>2026-12-20T12:10:15.648Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/rankings/72h/</loc>
-    <lastmod>2026-12-20T00:09:56.152Z</lastmod>
+    <lastmod>2026-12-20T12:10:15.648Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/rankings/7d/</loc>
-    <lastmod>2026-12-20T00:09:56.152Z</lastmod>
+    <lastmod>2026-12-20T12:10:15.648Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -846,13 +846,25 @@
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/teachers-day/</loc>
-    <lastmod>2026-12-05T07:53:18.962Z</lastmod>
+    <lastmod>2026-12-20T12:10:15.648Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://br.aeiou.now/covers/teachers-day.png</image:loc>
       <image:title>Teachers&apos; Day</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://br.aeiou.now/topic/teachers-day/cn/</loc>
+    <lastmod>2026-12-20T12:10:15.648Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://br.aeiou.now/topic/teachers-day/in/</loc>
+    <lastmod>2026-12-20T12:10:15.648Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://br.aeiou.now/topic/weddings-and-customs/</loc>
