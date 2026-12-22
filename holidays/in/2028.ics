@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Índia 2028
-X-WR-CALDESC:O Índia tem 17 feriados nacionais em 2028.
+X-WR-CALDESC:Índia: 17 dias de folga por feriados nacionais em 2028.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

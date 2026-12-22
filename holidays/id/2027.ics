@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Indonésia 2027
-X-WR-CALDESC:O Indonésia tem 17 feriados nacionais em 2027.
+X-WR-CALDESC:Indonésia: 18 dias de folga por feriados nacionais em 2027.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
